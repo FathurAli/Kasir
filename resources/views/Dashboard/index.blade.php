@@ -6,7 +6,7 @@
         <div class="breadcrumb">
             <span class="breadcrumb-item">Dashboard</span>
         </div>
-        <h2 class="page-title">Dashboard</h2>
+        {{-- <h2 class="page-title">Dashboard</h2> --}}
     </div>
 
     @if (Auth::user()->role === 'admin')
